@@ -10,5 +10,5 @@ and the project was proposed.
 The project is a multi-week final project for the Open Source class listed above, and as such is being continually
 worked on. The goal of the team was to have a MVP (minimum viable product) by the end of the semester, consisting
 of a lobby where users can chat and participate in the game, and allow for many connections at once. Future efforts
-are listed on the [Future Roadmap](ADD LINK HERE) page, which includes possibilities for where the project may
+are listed on the [Future Roadmap](https://github.com/TLouison/StoryHop/wiki/Future-Roadmap) page, which includes possibilities for where the project may
 one day end up.
