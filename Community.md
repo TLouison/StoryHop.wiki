@@ -1,5 +1,3 @@
-# Community
-
 ## Communication
 For all community discussion, either on-topic of off, please use the [community Discord](https://discord.gg/jwhGn8S)!
 If the link doesn't work, please message anyone on the core team or open an issue.

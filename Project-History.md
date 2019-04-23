@@ -1,5 +1,3 @@
-# Project History
-
 This project was created as an open source final project in CSCI-49XX at Rensselaer Polytechnic Institute.
 
 ## Origins
