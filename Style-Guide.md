@@ -7,7 +7,7 @@ This project holds the [JavaScript Style Guide][js] from Google Style Guides.
 This project holds the [HTML/CSS Style Guide][htmlcss] from Google Style Guides.
 
 ## Documentation
-All documentation is written in [Github Flavored Markdown][gfm] and adheres to the following style guidelines:
+All documentation is written in [Github Flavored Markdown][gfm] and adheres to the following guidelines:
 * Titles are done in H1  
 * Subtitles/subsection are done in H2
 * In-line URLs are formatted as Link References
