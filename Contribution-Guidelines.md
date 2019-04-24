@@ -6,6 +6,7 @@ We want to make contributing to StoryHop as easy and transparent as possible, so
 
 ## Community communications
 We use our [GitHub repository][shrepo] to host code, track issues and feature requests, and accept pull requests.  
+
 We use the [StoryHop Community Discord][shdiscord] for other community discussions.
 
 ## Submitting a bug fix or new feature
