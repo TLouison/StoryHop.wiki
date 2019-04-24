@@ -10,6 +10,7 @@ We use the [StoryHop Community Discord][shdiscord] for other community discussio
 
 ## Submitting a bug fix or new feature
 We use [GitHub Flow][ghflow], so Pull Requests are used to propose any and all changes to the codebase.   
+
 To submit changes, follow these steps:
 1. Fork the repository and create your branch for `master`.
 2. If you've added code, make sure you test it.
